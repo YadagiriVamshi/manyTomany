@@ -10,6 +10,7 @@ public class ManyToMany1Application {
 		SpringApplication.run(ManyToMany1Application.class, args);
 		System.out.println("vamshi");
 		System.out.println("vamshi");
+		System.out.println("vamssdjhfhi");
 	}
 
 }
